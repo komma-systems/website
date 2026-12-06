@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="'Source Sans 3','Helvetica Neue',Arial,sans-serif">
+  <rect width="1200" height="560" fill="#ffffff"/>
+
+  <text x="600" y="54" text-anchor="middle" font-size="21" fill="#6b6b6b" font-style="italic">one boundary, agreed by the two households it separates</text>
+
+  <!-- plots -->
+  <path d="M150 140 L540 140 L540 420 L150 420 Z" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+  <path d="M660 140 L1050 140 L1050 420 L660 420 Z" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="345" y="196" text-anchor="middle" font-size="27" fill="#1a1a1a">Household A</text>
+  <text x="855" y="196" text-anchor="middle" font-size="27" fill="#1a1a1a">Household B</text>
+
+  <!-- the shared boundary -->
+  <line x1="600" y1="120" x2="600" y2="440" stroke="#2222ee" stroke-width="3.5"/>
+  <circle cx="600" cy="280" r="11" fill="#ffffff" stroke="#2222ee" stroke-width="3.5"/>
+  <circle cx="600" cy="280" r="4" fill="#2222ee"/>
+  <text x="600" y="476" text-anchor="middle" font-size="20" font-weight="600" fill="#2222ee">THE SHARED BOUNDARY</text>
+
+  <!-- attestation arrows -->
+  <path d="M540 280 L578 280" stroke="#2222ee" stroke-width="2.5"/>
+  <path d="M578 280 l-11 -6 v12 z" fill="#2222ee"/>
+  <path d="M660 280 L622 280" stroke="#2222ee" stroke-width="2.5"/>
+  <path d="M622 280 l11 -6 v12 z" fill="#2222ee"/>
+
+  <!-- data stores -->
+  <rect x="200" y="256" width="290" height="104" rx="6" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="1.5"/>
+  <rect x="710" y="256" width="290" height="104" rx="6" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="345" y="292" text-anchor="middle" font-size="16" letter-spacing="2" fill="#6b6b6b">DATA STORE</text>
+  <text x="855" y="292" text-anchor="middle" font-size="16" letter-spacing="2" fill="#6b6b6b">DATA STORE</text>
+  <text x="345" y="325" text-anchor="middle" font-size="19" fill="#1a1a1a">the signed agreement</text>
+  <text x="855" y="325" text-anchor="middle" font-size="19" fill="#1a1a1a">the signed agreement</text>
+  <text x="345" y="348" text-anchor="middle" font-size="17" fill="#6b6b6b">held on A's own phone</text>
+  <text x="855" y="348" text-anchor="middle" font-size="17" fill="#6b6b6b">held on B's own phone</text>
+
+  <text x="600" y="524" text-anchor="middle" font-size="19" fill="#6b6b6b">No central map holds the record. It is assembled upward from agreements, only when a community seeks recognition.</text>
+</svg>
