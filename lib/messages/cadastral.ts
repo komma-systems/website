@@ -125,7 +125,7 @@ const en: CadastralMessages = {
   ],
   casesLabel: "Where We Are Testing It",
   casesLead:
-    "Three places, chosen for how differently the law meets informal tenure in each. Conversations are under way and nothing is established yet. Two precedents run through the work: Caño Martín Peña in Puerto Rico, the first community land trust formed in an informal settlement in Latin America and the Caribbean, where collective tenure won legal standing under Act 489 of 2004 and survived an attempt to revoke it; and Tanzania-Bondeni in Voi, Kenya, set up around 530 households a decade earlier on public land, with no legal framework that could register it and lasting trouble holding its structure together. The distance between those two outcomes is most of what this research is about.",
+    "Three places, chosen for how differently the law meets informal tenure in each. Conversations are under way and nothing is established yet. The precedent we study throughout is Caño Martín Peña in Puerto Rico, the first community land trust formed in an informal settlement in Latin America and the Caribbean, where collective tenure won legal standing under Act 489 of 2004 and survived an attempt to revoke it.",
   cases: [
     { title: "Cape Town", desc: "South Africa, with the ICCLT and a local partner." },
     { title: "Brazil", desc: "Scoping, partner to be confirmed." },
@@ -232,7 +232,7 @@ const de: CadastralMessages = {
   ],
   casesLabel: "Wo wir es erproben",
   casesLead:
-    "Drei Orte, ausgewählt danach, wie unterschiedlich das Recht dort auf informellen Besitz trifft. Gespräche laufen, festgelegt ist noch nichts. Zwei Präzedenzfälle ziehen sich durch die Arbeit: Caño Martín Peña in Puerto Rico, der erste Community Land Trust, der in einer informellen Siedlung in Lateinamerika und der Karibik entstand, wo kollektiver Besitz durch das Gesetz 489 von 2004 Rechtsgeltung erlangte und einen Widerrufsversuch überstand; und Tanzania-Bondeni in Voi, Kenia, ein Jahrzehnt früher für rund 530 Haushalte auf öffentlichem Grund eingerichtet, ohne rechtlichen Rahmen, der ihn hätte eintragen können, und mit anhaltenden Schwierigkeiten, seine Struktur zu halten. Der Abstand zwischen diesen beiden Ergebnissen ist weitgehend das, worum es in dieser Forschung geht.",
+    "Drei Orte, ausgewählt danach, wie unterschiedlich das Recht dort auf informellen Besitz trifft. Gespräche laufen, festgelegt ist noch nichts. Der Präzedenzfall, den wir durchgehend untersuchen, ist Caño Martín Peña in Puerto Rico, der erste Community Land Trust, der in einer informellen Siedlung in Lateinamerika und der Karibik entstand, wo kollektiver Besitz durch das Gesetz 489 von 2004 Rechtsgeltung erlangte und einen Widerrufsversuch überstand.",
   cases: [
     { title: "Kapstadt", desc: "Südafrika, mit dem ICCLT und einem lokalen Partner." },
     { title: "Brasilien", desc: "In Klärung, Partner noch offen." },
