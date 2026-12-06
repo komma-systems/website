@@ -58,26 +58,24 @@ const en: HomeMessages = {
   researchSubtitle: "Research and strategy to \nforge a new civics",
   heroSecondary: "Explore the initiatives",
   intro1:
-    "A research and\nrelational technology studio using\nartistic inquiry and real-world demonstration to shift collective imagination around how we value, own, govern and care for what we hold in common, beginning with land and housing.",
+    "KOMMA researches, designs and tests the\nfinancing, legal and governance mechanisms for\nholding and caring for things in common, beginning with land and housing. We turn what works into tools and models others can reuse.",
   heroCredential: "10+ years of experience across spatial design, finance,\ngovernance, technology and communities.",
   partners: "Partners",
   partnersIntro: "Working with organisations advancing new forms of collective action.",
   who: {
     label: "Who we work with",
     lead: "Our work is made possible through place-based partnerships. We work with the people closest to the ground, the institutions that shape the territory, and the organisations that can help new models take root and be adapted in new contexts.",
-    cta: "Let\u2019s talk",
+    cta: "Talk to KOMMA",
     paths: [
       { title: "Public institutions", body: "We work with public institutions to develop and test new approaches to collective challenges." },
       { title: "Funders and philanthropy", body: "We work with funders to turn research and capital into practical experiments with potential beyond a single place." },
-      { title: "Private businesses", body: "We work with businesses to develop partnerships that connect economic activity with the long-term value and care of a place." },
       { title: "Communities and land projects", body: "We work with communities to develop the mechanisms and infrastructure needed to make collective ownership and care viable." },
-      { title: "Researchers and institutional partners", body: "We work with researchers and institutions to bring applied research into contact with real places and practical experimentation." },
-      { title: "European consortia", body: "We join European research and innovation consortia as a practice partner, bringing live pilots, civic technology and experience from the ground." },
+      { title: "Research consortia", body: "We join European research and innovation consortia as a practice partner, bringing live pilots, civic technology and experience from the ground." },
     ],
   },
   howWeWork: "How we work",
   howWeWorkLead: "We start from the realities of a place, working with the people and institutions already shaping it. Together, we research, design and test new mechanisms across governance, finance, relations and technology.",
-  howWeWorkLead2: "We demonstrate them, document what works as patterns, and turn those patterns into models, tools and civic technologies that others can use and adapt. What we learn in one place can inform what is built in another.",
+  howWeWorkLead2: "We make the work public and testable through built installations and demonstrators. We document what works as patterns, and turn those patterns into models, tools and civic technologies that others can use and adapt. What we learn in one place can inform what is built in another.",
   howSteps: [
     { key: "research", label: "Research", description: "Understand the conditions, relationships and systems shaping what is possible in a place." },
     { key: "design", label: "Mechanism Design", description: "Develop new mechanisms of governance, finance, relations and technology with the people involved." },
@@ -94,25 +92,25 @@ const en: HomeMessages = {
   approachCards: [
     {
       key: "wealth",
-      heading: "Inverting Civic Wealth",
+      heading: "Community and neighbourhood finance",
       description:
         "Supporting communities through co-designing innovative economic tools to enhance control over housing and land ownership. Pooled funding, community-driven exit strategies, multi-capital currencies, and bioregional banking reshape how wealth flows within neighbourhoods and interconnected communities.",
     },
     {
       key: "agreements",
-      heading: "Modernising Agreements",
+      heading: "Legal and governance frameworks",
       description:
         "Crafting modular and automated governance, policy and legal frameworks that redefine how communities own and care. We work to implement interoperable organisational models to create scalable systems that meet evolving needs.",
     },
     {
       key: "rituals",
-      heading: "Cultivating Playful Rituals",
+      heading: "Decision-making that holds",
       description:
         "Integrating governance into everyday life through human-centric design. Including sociocratic decision-making, digital coordination tools, and innovative hardware to enhance collective collaboration by smoothly connecting digital and physical spaces.",
     },
     {
       key: "technology",
-      heading: "Building Civic Technology",
+      heading: "Civic technology",
       description:
         "We build the technology these mechanisms run on. AI that processes deliberation on the device, hardware built for the room, knowledge graphs that keep collective positions traceable, and decentralised registries validated by many hands. Prototyped in real deployments and designed to stay with the communities using them.",
     },
