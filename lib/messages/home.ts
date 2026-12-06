@@ -172,7 +172,7 @@ const de: HomeMessages = {
   approachCards: [
     {
       key: "wealth",
-      heading: "Gemeinschafts- und Nachbarschaftsfinanzierung",
+      heading: "Nachbarschaftsfinanzierung",
       description:
         "Gemeinschaften unterstützen, indem wir innovative ökonomische Werkzeuge mitgestalten, für mehr Kontrolle über Wohnen und Land. Gemeinsame Finanzierung, gemeinschaftlich gesteuerte Exit-Strategien, Multi-Kapital-Währungen und bioregionales Banking verändern, wie Wohlstand in Quartieren und vernetzten Gemeinschaften fließt.",
     },
