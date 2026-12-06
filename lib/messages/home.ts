@@ -138,26 +138,24 @@ const de: HomeMessages = {
   researchSubtitle: "Forschung und Strategie für \neine neue Zivilgesellschaft",
   heroSecondary: "Initiativen entdecken",
   intro1:
-    "Ein Studio für Forschung und\nrelationale Technologie,\ndas mit künstlerischer Erkundung und realen Demonstratoren das kollektive Bild davon verschiebt, wie wir das gemeinsam Gehaltene schätzen, besitzen, verwalten und pflegen, beginnend mit Boden und Wohnen.",
+    "KOMMA erforscht, entwirft und erprobt die\nFinanzierungs-, Rechts- und Governance-Mechanismen\nfür das gemeinsame Halten und Pflegen, beginnend mit Boden und Wohnen. Was sich bewährt, übersetzen wir in Werkzeuge und Modelle, die andere weiterverwenden können.",
   heroCredential: "Über 10 Jahre Erfahrung in räumlicher Gestaltung, Finanzen,\nGovernance, Technologie und Gemeinschaften.",
   partners: "Partner",
   partnersIntro: "Wir arbeiten mit Organisationen, die neue Formen kollektiven Handelns vorantreiben.",
   who: {
     label: "Mit wem wir arbeiten",
     lead: "Unsere Arbeit wird durch ortsbezogene Partnerschaften möglich. Wir arbeiten mit den Menschen vor Ort, mit den Institutionen, die das Territorium prägen, und mit den Organisationen, die neuen Modellen helfen können, Wurzeln zu schlagen und in neuen Kontexten Anwendung zu finden.",
-    cta: "Sprechen Sie mit uns",
+    cta: "Mit KOMMA sprechen",
     paths: [
       { title: "Öffentliche Institutionen", body: "Wir arbeiten mit öffentlichen Institutionen, um neue Ansätze für kollektive Aufgaben zu entwickeln und zu erproben." },
       { title: "Förderer und Philanthropie", body: "Wir arbeiten mit Förderern, um Forschung und Kapital in praktische Experimente zu verwandeln, deren Potenzial über einen einzelnen Ort hinausreicht." },
-      { title: "Privatwirtschaft", body: "Wir arbeiten mit Unternehmen an Partnerschaften, die wirtschaftliche Aktivität mit dem langfristigen Wert und der Pflege eines Ortes verbinden." },
       { title: "Gemeinschaften und Landprojekte", body: "Wir arbeiten mit Gemeinschaften an den Mechanismen und der Infrastruktur, die kollektives Eigentum und kollektive Sorge tragfähig machen." },
-      { title: "Forschende und\ninstitutionelle Partner", body: "Wir arbeiten mit Forschenden und Institutionen, um angewandte Forschung in Kontakt mit realen Orten und praktischem Experimentieren zu bringen." },
-      { title: "Europäische Konsortien", body: "Wir treten europäischen Forschungs- und Innovationskonsortien als Praxispartner bei, mit laufenden Piloten, ziviler Technologie und Erfahrung vor Ort." },
+      { title: "Forschungskonsortien", body: "Wir treten europäischen Forschungs- und Innovationskonsortien als Praxispartner bei, mit laufenden Piloten, ziviler Technologie und Erfahrung vor Ort." },
     ],
   },
   howWeWork: "Wie wir arbeiten",
   howWeWorkLead: "Wir beginnen bei den Realitäten eines Ortes und arbeiten mit den Menschen und Institutionen, die ihn bereits prägen. Gemeinsam erforschen, entwerfen und erproben wir neue Mechanismen in Governance, Finanzen, Beziehungen und Technologie.",
-  howWeWorkLead2: "Wir demonstrieren sie, dokumentieren als Muster, was funktioniert, und übersetzen diese Muster in Modelle, Werkzeuge und zivilgesellschaftliche Technologien, die andere nutzen und anpassen können. Was wir an einem Ort lernen, kann einfließen in das, was an einem anderen entsteht.",
+  howWeWorkLead2: "Wir machen die Arbeit öffentlich und überprüfbar durch gebaute Installationen und Demonstratoren. Wir dokumentieren als Muster, was funktioniert, und übersetzen diese Muster in Modelle, Werkzeuge und zivilgesellschaftliche Technologien, die andere nutzen und anpassen können. Was wir an einem Ort lernen, kann einfließen in das, was an einem anderen entsteht.",
   howSteps: [
     { key: "research", label: "Forschung", description: "Die Bedingungen, Beziehungen und Systeme verstehen, die bestimmen, was an einem Ort möglich ist." },
     { key: "design", label: "Mechanismus-Design", description: "Neue Mechanismen für Governance, Finanzen, Beziehungen und Technologie gemeinsam mit den Beteiligten entwickeln." },
@@ -174,25 +172,25 @@ const de: HomeMessages = {
   approachCards: [
     {
       key: "wealth",
-      heading: "Ziviles Gemeinwohl neu denken",
+      heading: "Gemeinschafts- und Nachbarschaftsfinanzierung",
       description:
         "Gemeinschaften unterstützen, indem wir innovative ökonomische Werkzeuge mitgestalten, für mehr Kontrolle über Wohnen und Land. Gemeinsame Finanzierung, gemeinschaftlich gesteuerte Exit-Strategien, Multi-Kapital-Währungen und bioregionales Banking verändern, wie Wohlstand in Quartieren und vernetzten Gemeinschaften fließt.",
     },
     {
       key: "agreements",
-      heading: "Vereinbarungen modernisieren",
+      heading: "Rechts- und Governance-Rahmen",
       description:
         "Modulare und automatisierte Governance-, Politik- und Rechtsrahmen, die neu definieren, wie Gemeinschaften besitzen und fürsorgen. Wir setzen interoperable Organisationsmodelle um, um skalierbare Systeme für sich wandelnde Bedürfnisse zu schaffen.",
     },
     {
       key: "rituals",
-      heading: "Spielerische Rituale kultivieren",
+      heading: "Entscheidungen, die tragen",
       description:
         "Governance in den Alltag integrieren, humanzentriert gestaltet. Mit soziokratischer Entscheidungsfindung, digitalen Koordinationswerkzeugen und innovativer Hardware, die kollektive Zusammenarbeit verbindet und digitale und physische Räume nahtlos verzahnt.",
     },
     {
       key: "technology",
-      heading: "Zivilgesellschaftliche Technologie bauen",
+      heading: "Zivilgesellschaftliche Technologie",
       description:
         "Wir bauen die Technologie, auf der diese Mechanismen laufen. KI, die Deliberation direkt auf dem Gerät verarbeitet, Hardware für den Raum, Wissensgraphen, die kollektive Positionen nachvollziehbar halten, und dezentrale Register, die von vielen Händen validiert werden. Erprobt in realen Einsätzen und so gestaltet, dass sie bei den Gemeinschaften bleibt, die sie nutzen.",
     },
