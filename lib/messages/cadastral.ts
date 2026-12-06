@@ -68,7 +68,7 @@ const en: CadastralMessages = {
     contactCta: "Contribute to the research →",
   },
   intro: [
-    "We are developing programmable cadastral institutions for informal settlements, as a response to a question that long predates any of the technology involved: who is allowed to prove they belong where they live. The research is led by Charlie Fisher, who holds the [Ethereum Foundation PhD Fellowship 2026](https://esp.ethereum.foundation/rounds/phdfp26) for this work, with Komma as its home. The registry that comes out of it records land as the agreements between the people who hold it, so that a community can govern its own record of who is where without that record becoming a public map of who holds what.",
+    "We are developing programmable cadastral institutions for informal settlements, as a response to a question that long predates any of the technology involved: who is allowed to prove they belong where they live. The research is led by Charlie Fisher, who holds the [Ethereum Foundation PhD Fellowship 2026](https://esp.ethereum.foundation/rounds/phdfp26) for this work. The registry that comes out of it records land as the agreements between the people who hold it, so that a community can govern its own record of who is where without that record becoming a public map of who holds what.",
   ],
   problemLabel: "The Problem",
   problem: [
@@ -76,13 +76,12 @@ const en: CadastralMessages = {
     "Formal titling is the usual prescription, and its record is mixed to harmful. A register makes a poor community legible to speculators and to the state at the same moment it makes them legible to the law. Digitisation does not settle the question either, because the hard part of a land record has never been the database: it is adjudication, legitimacy and governance.",
     "Two decades of participatory mapping have produced tools that work: STDM, Cadasta, OpenStreetMap, and still none of them bridges community-collected data to legal recognition, so the data stays only advocacy material.",
   ],
-  landscapeLabel: "Stewardship",
+  landscapeLabel: "The Empty Corner",
   landscapeLead: [
     "Every blockchain land registry so far has repeated the assumptions of the system it meant to replace. Georgia hashed a centralised state database. Zambia's Medici put names, identity numbers and photographs into a state record. Dubai put every title on-chain with deeds trading, optimised for market liquidity, which is the opposite of what a settlement needs.",
-    "The agreement these communities need is stewardship: a right to use, to manage and to stay, with selling deliberately left out. Its three features are possession, custom and inalienability, and inalienability already works in law, in the Mietshäuser Syndikat (tenement syndicate) in Freiburg and in Fundació Emprius in Catalonia. The work here is to make that commitment programmable and portable.",
   ],
   cornerCaption:
-    "Existing land registries, placed by how they are governed and how legible they make a community. Commodification runs as a diagonal across both, since a register that makes land easy to read also tends to make it easy to trade. The corner nothing occupies is decentralised, low-legibility and decommodified while still recognised in law, and that is what this research tries to build.",
+    "Every pilot on the chart sits in the same corner, centralised and highly legible, with commodification rising along the diagonal as a register that makes land easy to read also makes it easy to trade. The research and its demonstrators land in the opposite corner, which is empty: a register that stays decentralised, low in legibility and decommodified, and is still recognised in law.",
   whatLabel: "Research Proposal",
   whatIntro: [
     "What this research sets out to build is the bridge between those two things: a way for a settlement to collect its own land record and have that record carry evidential weight with a court or a registry, on terms the community itself sets. Making a claim should not require a household to expose who they are and what they hold to anyone who asks, so control over who can read a record, and when, is part of the design rather than something added afterwards.",
@@ -103,7 +102,8 @@ const en: CadastralMessages = {
       body: "When a community decides to seek recognition, members pool their own records into a single collective, verifiable submission that can meet an evidentiary standard.",
     },
   ],
-  attestationCaption: "A single boundary agreement, the unit the whole registry is built from.",
+  attestationCaption:
+    "Two neighbours agree the boundary between them, and the signed agreement is written into both of their data stores instead of into a central map. The registry is assembled upward out of agreements like this one, and only when a community decides to seek recognition.",
   frameworkLabel: "The Framework",
   frameworkLead:
     "The contribution is a taxonomy: which rules in a land registry should be fixed in infrastructure, which should be tunable by the community, and which must stay with human judgement.",
@@ -177,7 +177,7 @@ const de: CadastralMessages = {
     contactCta: "An der Forschung mitwirken →",
   },
   intro: [
-    "Wir entwickeln programmierbare Katasterinstitutionen für informelle Siedlungen, als Antwort auf eine Frage, die jeder beteiligten Technologie weit vorausgeht: Wer darf beweisen, dorthin zu gehören, wo das eigene Zuhause steht? Die Forschung wird von Charlie Fisher geleitet, der dafür das [Ethereum Foundation PhD Fellowship 2026](https://esp.ethereum.foundation/rounds/phdfp26) erhalten hat, und ist bei Komma angesiedelt. Das Register, das daraus hervorgeht, erfasst Land als die Vereinbarungen zwischen den Menschen, die es halten, damit eine Gemeinschaft ihre eigene Aufzeichnung darüber führen kann, wer wo lebt, ohne dass diese Aufzeichnung zu einer öffentlichen Karte darüber wird, wer was hält.",
+    "Wir entwickeln programmierbare Katasterinstitutionen für informelle Siedlungen, als Antwort auf eine Frage, die jeder beteiligten Technologie weit vorausgeht: Wer darf beweisen, dorthin zu gehören, wo das eigene Zuhause steht? Die Forschung wird von Charlie Fisher geleitet, der dafür das [Ethereum Foundation PhD Fellowship 2026](https://esp.ethereum.foundation/rounds/phdfp26) erhalten hat. Das Register, das daraus hervorgeht, erfasst Land als die Vereinbarungen zwischen den Menschen, die es halten, damit eine Gemeinschaft ihre eigene Aufzeichnung darüber führen kann, wer wo lebt, ohne dass diese Aufzeichnung zu einer öffentlichen Karte darüber wird, wer was hält.",
   ],
   problemLabel: "Das Problem",
   problem: [
@@ -185,13 +185,12 @@ const de: CadastralMessages = {
     "Die formale Vergabe von Eigentumstiteln ist das übliche Rezept, und ihre Bilanz reicht von gemischt bis schädlich. Ein Register macht eine arme Gemeinschaft für Spekulanten und für den Staat genau in dem Moment lesbar, in dem es sie für das Recht lesbar macht. Auch Digitalisierung löst die Frage nicht, denn das Schwierige an einem Landregister war nie die Datenbank: Es sind Rechtsfeststellung, Legitimität und Governance.",
     "Zwei Jahrzehnte partizipativer Kartierung haben funktionierende Werkzeuge hervorgebracht: STDM, Cadasta, OpenStreetMap, und noch immer schlägt keines davon die Brücke von gemeinschaftlich erhobenen Daten zur rechtlichen Anerkennung, also bleiben die Daten bloßes Material für Advocacy (Interessenvertretung).",
   ],
-  landscapeLabel: "Stewardship",
+  landscapeLabel: "Die leere Ecke",
   landscapeLead: [
     "Jedes Blockchain-Landregister hat bisher die Annahmen des Systems wiederholt, das es ersetzen sollte. Georgien schrieb lediglich Hashwerte einer zentralen staatlichen Datenbank in die Blockchain. Sambias Medici schrieb Namen, Ausweisnummern und Fotos in ein staatliches Register. Dubai brachte jeden Titel on-chain, mit handelbaren Urkunden, optimiert für Marktliquidität, also das Gegenteil dessen, was eine Siedlung braucht.",
-    "Die Vereinbarung, die diese Gemeinschaften brauchen, ist Stewardship (treuhänderische Obhut): ein Recht zu nutzen, zu verwalten und zu bleiben, wobei der Verkauf bewusst ausgenommen bleibt. Ihre drei Merkmale sind Besitz, Gewohnheit und Unveräußerlichkeit, und die Unveräußerlichkeit funktioniert rechtlich bereits, im Mietshäuser Syndikat in Freiburg und in der Fundació Emprius in Katalonien. Die Arbeit besteht darin, diese Bindung programmierbar und übertragbar zu machen.",
   ],
   cornerCaption:
-    "Bestehende Landregister, eingeordnet danach, wie sie verwaltet werden und wie lesbar sie eine Gemeinschaft machen. Die Kommodifizierung verläuft als Diagonale über beide Achsen, denn ein Register, das Land leicht lesbar macht, macht es meist auch leicht handelbar. Die Ecke, die niemand besetzt, ist dezentral, gering lesbar und dekommodifiziert und dennoch rechtlich anerkannt, und genau das will diese Forschung bauen.",
+    "Alle Pilotprojekte im Diagramm liegen in derselben Ecke, zentral verwaltet und hoch lesbar, und entlang der Diagonale steigt die Kommodifizierung, denn ein Register, das Land leicht lesbar macht, macht es auch leicht handelbar. Die Forschung und ihre Demonstratoren landen in der gegenüberliegenden Ecke, die leer ist: ein Register, das dezentral, gering lesbar und dekommodifiziert bleibt und dennoch rechtlich anerkannt ist.",
   whatLabel: "Forschungsvorhaben",
   whatIntro: [
     "Was diese Forschung bauen will, ist genau diese Brücke: ein Weg, auf dem eine Siedlung ihre eigene Landaufzeichnung erhebt und diese Aufzeichnung vor einem Gericht oder einem Grundbuchamt Beweiskraft entfaltet, zu Bedingungen, die die Gemeinschaft selbst setzt. Einen Anspruch geltend zu machen sollte von einem Haushalt nicht verlangen, jedem Fragenden offenzulegen, wer er ist und was er hält. Die Kontrolle darüber, wer eine Aufzeichnung lesen darf und wann, ist deshalb von Anfang an Teil des Entwurfs und nicht etwas nachträglich Hinzugefügtes.",
@@ -212,7 +211,8 @@ const de: CadastralMessages = {
       body: "Beschließt eine Gemeinschaft, Anerkennung zu suchen, bündeln die Mitglieder ihre eigenen Aufzeichnungen zu einer kollektiven, überprüfbaren Eingabe, die einem Beweismaßstab genügen kann.",
     },
   ],
-  attestationCaption: "Eine einzelne Grenzvereinbarung, der Baustein, aus dem das ganze Register aufgebaut ist.",
+  attestationCaption:
+    "Zwei Nachbarn einigen sich auf die Grenze zwischen ihnen, und die unterzeichnete Vereinbarung wird in beide Datenspeicher geschrieben statt in eine zentrale Karte. Das Register entsteht von unten aus Vereinbarungen wie dieser, und erst dann, wenn eine Gemeinschaft Anerkennung sucht.",
   frameworkLabel: "Der Rahmen",
   frameworkLead:
     "Der Beitrag ist eine Taxonomie: welche Regeln eines Landregisters in der Infrastruktur festgeschrieben gehören, welche die Gemeinschaft einstellen können soll und welche beim menschlichen Urteil bleiben müssen.",

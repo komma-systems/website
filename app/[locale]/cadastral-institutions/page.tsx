@@ -69,13 +69,37 @@ function renderLinks(text: string) {
 }
 
 /** Diagrams come from the Devcon deck and are drawn on white, so they sit on a white plate. */
-function Plate({ src, alt, caption }: { src: string; alt: string; caption: string }) {
+function Plate({
+  src,
+  alt,
+  caption,
+  notes,
+}: {
+  src: string
+  alt: string
+  caption?: string
+  notes?: { label: string; body: string }[]
+}) {
   return (
     <figure className="mt-8">
       <div className="bg-white p-4 sm:p-6">
         <img src={src} alt={alt} className="w-full" />
       </div>
-      <figcaption className={captionClasses}>{caption}</figcaption>
+      {caption ? <figcaption className={captionClasses}>{caption}</figcaption> : null}
+      {notes ? (
+        <figcaption className="mt-4 grid grid-cols-1 gap-6 border-t border-white/15 pt-4 sm:grid-cols-2">
+          {notes.map((note) => (
+            <div key={note.label}>
+              <p className="font-grotesk text-[11px] font-medium uppercase tracking-[0.2em] text-white/40">
+                {note.label}
+              </p>
+              <p className="[text-wrap:pretty] mt-2 font-grotesk text-[13.5px] font-light leading-6 text-white/60">
+                {note.body}
+              </p>
+            </div>
+          ))}
+        </figcaption>
+      ) : null}
     </figure>
   )
 }
