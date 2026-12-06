@@ -60,7 +60,7 @@ function renderLinks(text: string) {
         href={match[2]}
         target="_blank"
         rel="noopener noreferrer"
-        className="border-b border-white/35 transition-colors hover:border-cream hover:text-cream"
+        className="text-white/55 border-b border-white/25 transition-colors hover:border-cream hover:text-cream"
       >
         {match[1]}
       </a>
@@ -232,7 +232,12 @@ export default async function CadastralInstitutionsPage({ params }: PageProps) {
               />
 
               <p className={labelClasses}>{t.whatLabel}</p>
-              <p className={`${proseClasses} mb-7 text-white`}>{t.whatLead}</p>
+              {t.whatIntro.map((para, i) => (
+                <p key={i} className={`${proseClasses}${i > 0 ? " mt-6" : ""}`}>
+                  {renderLinks(para)}
+                </p>
+              ))}
+              <p className={`${proseClasses} mb-7 mt-6 text-white`}>{renderLinks(t.whatLead)}</p>
               <div className="space-y-5">
                 {t.what.map((step, i) => (
                   <div

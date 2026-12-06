@@ -27,6 +27,7 @@ export type CadastralMessages = {
   landscapeLead: string
   cornerCaption: string
   whatLabel: string
+  whatIntro: string[]
   whatLead: string
   what: { title: string; body: string }[]
   attestationCaption: string
@@ -73,15 +74,17 @@ const en: CadastralMessages = {
   problem: [
     "About a billion people live in informal settlements, roughly one in eight people alive today. Communities customarily hold at least half of the world's land, and about 11% of it is legally recognised. Tenure that is entirely real on the ground stays invisible to the register.",
     "Formal titling is the usual prescription, and its record is mixed to harmful. A register makes a poor community legible to speculators and to the state at the same moment it makes them legible to the law. Digitisation does not settle the question either, because the hard part of a land record has never been the database: it is adjudication, legitimacy and governance.",
-    "Two decades of participatory mapping have produced tools that work: STDM, Cadasta, OpenStreetMap. None of them bridges community-collected data to legal recognition, so the data stays advocacy material.",
-    "What this research sets out to build is the bridge between those two things: a way for a settlement to collect its own land record and have that record carry evidential weight with a court or a registry, on terms the community itself sets. Making a claim should not require a household to expose who they are and what they hold to anyone who asks, so control over who can read a record, and when, is part of the design rather than something added afterwards.",
+    "Two decades of participatory mapping have produced tools that work: STDM, Cadasta, OpenStreetMap, and still none of them bridges community-collected data to legal recognition, so the data stays only advocacy material.",
   ],
   landscapeLabel: "The Empty Corner",
   landscapeLead:
     "Every blockchain land registry so far has repeated the assumptions of the system it meant to replace. Georgia hashed a centralised state database. Zambia's Medici put names, identity numbers and photographs into a state record. Dubai put every title on-chain with deeds trading, optimised for market liquidity, which is the opposite of what a settlement needs.",
   cornerCaption:
-    "Commodification as a third axis. Legibility and commodification usually travel together, and they are not the same thing. The target is decentralised, low-legibility and decommodified, yet still recognised in law.",
-  whatLabel: "How It Works",
+    "Existing land registries, placed by how they are governed and how legible they make a community. The corner nothing occupies is decentralised and low-legibility while still recognised in law, and that is what this research tries to build.",
+  whatLabel: "Research Proposal",
+  whatIntro: [
+    "What this research sets out to build is the bridge between those two things: a way for a settlement to collect its own land record and have that record carry evidential weight with a court or a registry, on terms the community itself sets. Making a claim should not require a household to expose who they are and what they hold to anyone who asks, so control over who can read a record, and when, is part of the design rather than something added afterwards.",
+  ],
   whatLead:
     "A boundary agreement is a verifiable credential conforming to the LADM and STDM domain model, linking a party, a right and a spatial unit.",
   what: [
@@ -122,7 +125,7 @@ const en: CadastralMessages = {
   ],
   casesLabel: "Where We Are Testing It",
   casesLead:
-    "Three places, chosen for how differently the law meets informal tenure in each. Conversations are under way and nothing is established yet. The precedent we study throughout is Caño Martín Peña in Puerto Rico, the first community land trust formed in an informal settlement in Latin America and the Caribbean, where collective tenure won legal standing under Act 489 of 2004 and survived an attempt to revoke it.",
+    "Three places, chosen for how differently the law meets informal tenure in each. Conversations are under way and nothing is established yet. Two precedents run through the work: Caño Martín Peña in Puerto Rico, the first community land trust formed in an informal settlement in Latin America and the Caribbean, where collective tenure won legal standing under Act 489 of 2004 and survived an attempt to revoke it; and Tanzania-Bondeni in Voi, Kenya, set up around 530 households a decade earlier on public land, with no legal framework that could register it and lasting trouble holding its structure together. The distance between those two outcomes is most of what this research is about.",
   cases: [
     { title: "Cape Town", desc: "South Africa, with the ICCLT and a local partner." },
     { title: "Brazil", desc: "Scoping, partner to be confirmed." },
@@ -134,7 +137,7 @@ const en: CadastralMessages = {
   limitsLabel: "Honest Limits",
   limits: [
     "The design of the protocol will have to solve a set of problems that none of this technology removes on its own: the oracle problem, because nothing written to a ledger knows what is true on the ground; enforcement, which still depends on a state that is willing to act; adjudication, which is slow and human and should stay that way; faked claims and the exclusion of a community's own members; and the plain question of who maintains a register across decades.",
-    "What programmability offers against all that is narrow but real. Ostrom showed that communities govern shared land for generations without any central title, and the work here is to take a few of those commitments and encode them as credible ones, in a form that outlives the people who made them. A register built by an administration flattens what it records, while living and commons systems hold their complexity, and this research sits in that tension rather than claiming to resolve it.",
+    "Ostrom showed that communities govern shared land for generations without any central title, and the work here is to take a few of those commitments and encode them as credible ones, in a form that outlives the people who made them. A register built by an administration flattens what it records, while living and commons systems hold their complexity, and this research sits in that tension rather than claiming to resolve it.",
   ],
   askLabel: "Contribute to the research",
   ask: {
@@ -178,15 +181,17 @@ const de: CadastralMessages = {
   problem: [
     "Etwa eine Milliarde Menschen leben in informellen Siedlungen, ungefähr jeder achte Mensch. Gemeinschaften halten gewohnheitsrechtlich mindestens die Hälfte des Landes weltweit, rechtlich anerkannt sind davon rund 11%. Landbesitz, der vor Ort vollkommen real ist, bleibt für das Register unsichtbar.",
     "Die formale Vergabe von Eigentumstiteln ist das übliche Rezept, und ihre Bilanz reicht von gemischt bis schädlich. Ein Register macht eine arme Gemeinschaft für Spekulanten und für den Staat genau in dem Moment lesbar, in dem es sie für das Recht lesbar macht. Auch Digitalisierung löst die Frage nicht, denn das Schwierige an einem Landregister war nie die Datenbank: Es sind Rechtsfeststellung, Legitimität und Governance.",
-    "Zwei Jahrzehnte partizipativer Kartierung haben funktionierende Werkzeuge hervorgebracht: STDM, Cadasta, OpenStreetMap. Keines schlägt die Brücke von gemeinschaftlich erhobenen Daten zur rechtlichen Anerkennung, also bleiben die Daten Material für Advocacy (Interessenvertretung).",
-    "Was diese Forschung bauen will, ist genau diese Brücke: ein Weg, auf dem eine Siedlung ihre eigene Landaufzeichnung erhebt und diese Aufzeichnung vor einem Gericht oder einem Register Beweiskraft entfaltet, zu Bedingungen, die die Gemeinschaft selbst setzt. Einen Anspruch geltend zu machen sollte von einem Haushalt nicht verlangen, jedem Fragenden offenzulegen, wer er ist und was er hält. Die Kontrolle darüber, wer eine Aufzeichnung lesen darf und wann, ist deshalb von Anfang an Teil des Entwurfs und nicht etwas nachträglich Hinzugefügtes.",
+    "Zwei Jahrzehnte partizipativer Kartierung haben funktionierende Werkzeuge hervorgebracht: STDM, Cadasta, OpenStreetMap, und noch immer schlägt keines davon die Brücke von gemeinschaftlich erhobenen Daten zur rechtlichen Anerkennung, also bleiben die Daten bloßes Material für Advocacy (Interessenvertretung).",
   ],
   landscapeLabel: "Die leere Ecke",
   landscapeLead:
     "Jedes Blockchain-Landregister hat bisher die Annahmen des Systems wiederholt, das es ersetzen sollte. Georgien schrieb lediglich Hashwerte einer zentralen staatlichen Datenbank in die Blockchain. Sambias Medici schrieb Namen, Ausweisnummern und Fotos in ein staatliches Register. Dubai brachte jeden Titel on-chain, mit handelbaren Urkunden, optimiert für Marktliquidität, also das Gegenteil dessen, was eine Siedlung braucht.",
   cornerCaption:
-    "Kommodifizierung als dritte Achse. Lesbarkeit und Kommodifizierung treten meist gemeinsam auf und sind doch nicht dasselbe. Das Ziel ist dezentral, gering lesbar und dekommodifiziert, und dennoch rechtlich anerkannt.",
-  whatLabel: "Wie es funktioniert",
+    "Bestehende Landregister, eingeordnet danach, wie sie verwaltet werden und wie lesbar sie eine Gemeinschaft machen. Die Ecke, die niemand besetzt, ist dezentral und gering lesbar und dennoch rechtlich anerkannt, und genau das will diese Forschung bauen.",
+  whatLabel: "Forschungsvorhaben",
+  whatIntro: [
+    "Was diese Forschung bauen will, ist genau diese Brücke: ein Weg, auf dem eine Siedlung ihre eigene Landaufzeichnung erhebt und diese Aufzeichnung vor einem Gericht oder einem Grundbuchamt Beweiskraft entfaltet, zu Bedingungen, die die Gemeinschaft selbst setzt. Einen Anspruch geltend zu machen sollte von einem Haushalt nicht verlangen, jedem Fragenden offenzulegen, wer er ist und was er hält. Die Kontrolle darüber, wer eine Aufzeichnung lesen darf und wann, ist deshalb von Anfang an Teil des Entwurfs und nicht etwas nachträglich Hinzugefügtes.",
+  ],
   whatLead:
     "Eine Grenzvereinbarung ist ein Verifiable Credential (überprüfbarer Nachweis) nach dem LADM- und STDM-Domänenmodell, das Partei, Recht und Raumeinheit verknüpft.",
   what: [
@@ -227,7 +232,7 @@ const de: CadastralMessages = {
   ],
   casesLabel: "Wo wir es erproben",
   casesLead:
-    "Drei Orte, ausgewählt danach, wie unterschiedlich das Recht dort auf informellen Besitz trifft. Gespräche laufen, festgelegt ist noch nichts. Der Präzedenzfall, den wir durchgehend untersuchen, ist Caño Martín Peña in Puerto Rico, der erste Community Land Trust, der in einer informellen Siedlung in Lateinamerika und der Karibik entstand, wo kollektiver Besitz durch das Gesetz 489 von 2004 Rechtsgeltung erlangte und einen Widerrufsversuch überstand.",
+    "Drei Orte, ausgewählt danach, wie unterschiedlich das Recht dort auf informellen Besitz trifft. Gespräche laufen, festgelegt ist noch nichts. Zwei Präzedenzfälle ziehen sich durch die Arbeit: Caño Martín Peña in Puerto Rico, der erste Community Land Trust, der in einer informellen Siedlung in Lateinamerika und der Karibik entstand, wo kollektiver Besitz durch das Gesetz 489 von 2004 Rechtsgeltung erlangte und einen Widerrufsversuch überstand; und Tanzania-Bondeni in Voi, Kenia, ein Jahrzehnt früher für rund 530 Haushalte auf öffentlichem Grund eingerichtet, ohne rechtlichen Rahmen, der ihn hätte eintragen können, und mit anhaltenden Schwierigkeiten, seine Struktur zu halten. Der Abstand zwischen diesen beiden Ergebnissen ist weitgehend das, worum es in dieser Forschung geht.",
   cases: [
     { title: "Kapstadt", desc: "Südafrika, mit dem ICCLT und einem lokalen Partner." },
     { title: "Brasilien", desc: "In Klärung, Partner noch offen." },
@@ -239,7 +244,7 @@ const de: CadastralMessages = {
   limitsLabel: "Ehrliche Grenzen",
   limits: [
     "Das Design des Protokolls wird eine Reihe von Problemen lösen müssen, die keine dieser Technologien von sich aus beseitigt: das Orakelproblem, denn nichts, was in ein Ledger geschrieben wird, weiß, was vor Ort wahr ist; die Durchsetzung, die weiterhin von einem handlungsbereiten Staat abhängt; die Rechtsfeststellung, die langsam und menschlich ist und es bleiben sollte; gefälschte Ansprüche und der Ausschluss der eigenen Leute durch eine Gemeinschaft; und die schlichte Frage, wer ein Register über Jahrzehnte pflegt.",
-    "Was Programmierbarkeit dem entgegensetzt, ist eng begrenzt und doch real. Ostrom hat gezeigt, dass Gemeinschaften gemeinsames Land über Generationen ohne zentralen Titel verwalten, und die Arbeit besteht darin, einige dieser Zusagen als glaubwürdige Bindungen zu kodieren, in einer Form, die die Menschen überdauert, die sie gegeben haben. Ein von einer Verwaltung gebautes Register verflacht, was es erfasst, während lebendige und gemeinschaftliche Systeme ihre Komplexität halten, und diese Forschung steht in dieser Spannung, statt sie aufzulösen.",
+    "Ostrom hat gezeigt, dass Gemeinschaften gemeinsames Land über Generationen ohne zentralen Titel verwalten, und die Arbeit besteht darin, einige dieser Zusagen als glaubwürdige Bindungen zu kodieren, in einer Form, die die Menschen überdauert, die sie gegeben haben. Ein von einer Verwaltung gebautes Register verflacht, was es erfasst, während lebendige und gemeinschaftliche Systeme ihre Komplexität halten, und diese Forschung steht in dieser Spannung, statt sie aufzulösen.",
   ],
   askLabel: "An der Forschung mitwirken",
   ask: {
