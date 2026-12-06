@@ -224,7 +224,11 @@ export default async function CadastralInstitutionsPage({ params }: PageProps) {
               ))}
 
               <p className={labelClasses}>{t.landscapeLabel}</p>
-              <p className={proseClasses}>{t.landscapeLead}</p>
+              {t.landscapeLead.map((para, i) => (
+                <p key={i} className={`${proseClasses}${i > 0 ? " mt-6" : ""}`}>
+                  {renderLinks(para)}
+                </p>
+              ))}
               <Plate
                 src="/cadastral/empty-corner.png"
                 alt={t.cornerCaption}
