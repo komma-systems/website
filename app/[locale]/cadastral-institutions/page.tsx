@@ -6,7 +6,7 @@ import { localeAlternatesMetadata } from "@/lib/metadata/locale-alternates"
 import { cadastralMessages } from "@/lib/messages/cadastral"
 
 const description =
-  "Programmable cadastral institutions: community-controlled land registries built on self-sovereign relational data. Research under the Ethereum Foundation PhD Fellowship, led by Charlie Fisher with KOMMA Systems."
+  "Programmable cadastral institutions: community-controlled land registries built on self-sovereign relational data. Research under the Ethereum Foundation PhD Fellowship, led by Charlie Fisher."
 
 export async function generateMetadata({
   params,
