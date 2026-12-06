@@ -160,7 +160,7 @@ const de: CadastralMessages = {
     stageValue: "Forschung",
     places: "Orte",
     placesValue: ["Kapstadt, ZA", "Indien", "Brasilien"],
-    researcher: "Forscher",
+    researcher: "Forschungsleitung",
     researcherValue: "Charlie Fisher",
     researcherFellowship: "ICCLT Fellow",
     researcherUniversity: "Oxford Brookes University",
@@ -172,7 +172,7 @@ const de: CadastralMessages = {
     contactCta: "An der Forschung mitwirken →",
   },
   intro: [
-    "Wir entwickeln programmierbare Katasterinstitutionen für informelle Siedlungen, als Antwort auf eine Frage, die jeder beteiligten Technologie weit vorausgeht: Wer darf beweisen, dass er dort hingehört, wo er lebt? Die Forschung wird von Charlie Fisher geleitet, der dafür das [Ethereum Foundation PhD Fellowship 2026](https://esp.ethereum.foundation/rounds/phdfp26) hält, mit Komma als Zuhause der Arbeit. Das Register, das daraus hervorgeht, erfasst Land als die Vereinbarungen zwischen den Menschen, die es halten, damit eine Gemeinschaft ihre eigene Aufzeichnung darüber führen kann, wer wo lebt, ohne dass daraus eine öffentliche Karte darüber wird, wer was besitzt.",
+    "Wir entwickeln programmierbare Katasterinstitutionen für informelle Siedlungen, als Antwort auf eine Frage, die jeder beteiligten Technologie weit vorausgeht: Wer darf beweisen, dass er dort hingehört, wo er lebt? Die Forschung wird von Charlie Fisher geleitet, der dafür das [Ethereum Foundation PhD Fellowship 2026](https://esp.ethereum.foundation/rounds/phdfp26) hält, mit Komma als Zuhause der Arbeit. Das Register, das daraus hervorgeht, erfasst Land als die Vereinbarungen zwischen den Menschen, die es halten, damit eine Gemeinschaft ihre eigene Aufzeichnung darüber führen kann, wer wo lebt, ohne dass daraus eine öffentliche Karte darüber wird, wer was hält.",
   ],
   problemLabel: "Das Problem",
   problem: [
