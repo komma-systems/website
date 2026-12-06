@@ -172,18 +172,18 @@ const de: CadastralMessages = {
     contactCta: "An der Forschung mitwirken →",
   },
   intro: [
-    "Wir entwickeln programmierbare Katasterinstitutionen für informelle Siedlungen, als Antwort auf eine Frage, die jeder beteiligten Technologie weit vorausgeht: Wer darf beweisen, dass er dort hingehört, wo er lebt? Die Forschung wird von Charlie Fisher geleitet, der dafür das [Ethereum Foundation PhD Fellowship 2026](https://esp.ethereum.foundation/rounds/phdfp26) hält, mit Komma als Zuhause der Arbeit. Das Register, das daraus hervorgeht, erfasst Land als die Vereinbarungen zwischen den Menschen, die es halten, damit eine Gemeinschaft ihre eigene Aufzeichnung darüber führen kann, wer wo lebt, ohne dass daraus eine öffentliche Karte darüber wird, wer was hält.",
+    "Wir entwickeln programmierbare Katasterinstitutionen für informelle Siedlungen, als Antwort auf eine Frage, die jeder beteiligten Technologie weit vorausgeht: Wer darf beweisen, dorthin zu gehören, wo das eigene Zuhause steht? Die Forschung wird von Charlie Fisher geleitet, der dafür das [Ethereum Foundation PhD Fellowship 2026](https://esp.ethereum.foundation/rounds/phdfp26) erhalten hat, und ist bei Komma angesiedelt. Das Register, das daraus hervorgeht, erfasst Land als die Vereinbarungen zwischen den Menschen, die es halten, damit eine Gemeinschaft ihre eigene Aufzeichnung darüber führen kann, wer wo lebt, ohne dass diese Aufzeichnung zu einer öffentlichen Karte darüber wird, wer was hält.",
   ],
   problemLabel: "Das Problem",
   problem: [
-    "Etwa eine Milliarde Menschen leben in informellen Siedlungen, ungefähr jeder achte Mensch. Gemeinschaften halten gewohnheitsrechtlich mindestens die Hälfte des Landes weltweit, rechtlich anerkannt sind davon rund 11%. Besitz, der vor Ort vollkommen real ist, bleibt für das Register unsichtbar.",
-    "Formale Verbriefung ist das übliche Rezept, und ihre Bilanz reicht von gemischt bis schädlich. Ein Register macht eine arme Gemeinschaft für Spekulanten und für den Staat genau in dem Moment lesbar, in dem es sie für das Recht lesbar macht. Auch Digitalisierung löst die Frage nicht, denn das Schwierige an einem Landregister war nie die Datenbank: es sind Rechtsfeststellung, Legitimität und Governance.",
+    "Etwa eine Milliarde Menschen leben in informellen Siedlungen, ungefähr jeder achte Mensch. Gemeinschaften halten gewohnheitsrechtlich mindestens die Hälfte des Landes weltweit, rechtlich anerkannt sind davon rund 11%. Landbesitz, der vor Ort vollkommen real ist, bleibt für das Register unsichtbar.",
+    "Die formale Vergabe von Eigentumstiteln ist das übliche Rezept, und ihre Bilanz reicht von gemischt bis schädlich. Ein Register macht eine arme Gemeinschaft für Spekulanten und für den Staat genau in dem Moment lesbar, in dem es sie für das Recht lesbar macht. Auch Digitalisierung löst die Frage nicht, denn das Schwierige an einem Landregister war nie die Datenbank: Es sind Rechtsfeststellung, Legitimität und Governance.",
     "Zwei Jahrzehnte partizipativer Kartierung haben funktionierende Werkzeuge hervorgebracht: STDM, Cadasta, OpenStreetMap. Keines schlägt die Brücke von gemeinschaftlich erhobenen Daten zur rechtlichen Anerkennung, also bleiben die Daten Material für Advocacy (Interessenvertretung).",
-    "Was diese Forschung bauen will, ist genau diese Brücke: ein Weg, auf dem eine Siedlung ihre eigene Landaufzeichnung erhebt und diese Aufzeichnung vor einem Gericht oder einem Register Beweiskraft entfaltet, zu Bedingungen, die die Gemeinschaft selbst setzt. Einen Anspruch geltend zu machen sollte von einem Haushalt nicht verlangen, jedem Fragenden offenzulegen, wer er ist und was er hält, weshalb die Kontrolle darüber, wer eine Aufzeichnung lesen darf und wann, Teil des Entwurfs ist und nicht etwas nachträglich Hinzugefügtes.",
+    "Was diese Forschung bauen will, ist genau diese Brücke: ein Weg, auf dem eine Siedlung ihre eigene Landaufzeichnung erhebt und diese Aufzeichnung vor einem Gericht oder einem Register Beweiskraft entfaltet, zu Bedingungen, die die Gemeinschaft selbst setzt. Einen Anspruch geltend zu machen sollte von einem Haushalt nicht verlangen, jedem Fragenden offenzulegen, wer er ist und was er hält. Die Kontrolle darüber, wer eine Aufzeichnung lesen darf und wann, ist deshalb von Anfang an Teil des Entwurfs und nicht etwas nachträglich Hinzugefügtes.",
   ],
   landscapeLabel: "Die leere Ecke",
   landscapeLead:
-    "Jedes Blockchain-Landregister hat bisher die Annahmen des Systems wiederholt, das es ersetzen sollte. Georgien hashte eine zentrale staatliche Datenbank. Sambias Medici schrieb Namen, Ausweisnummern und Fotos in ein staatliches Register. Dubai brachte jeden Titel on-chain, mit handelbaren Urkunden, optimiert auf Marktliquidität, also das Gegenteil dessen, was eine Siedlung braucht.",
+    "Jedes Blockchain-Landregister hat bisher die Annahmen des Systems wiederholt, das es ersetzen sollte. Georgien schrieb lediglich Hashwerte einer zentralen staatlichen Datenbank in die Blockchain. Sambias Medici schrieb Namen, Ausweisnummern und Fotos in ein staatliches Register. Dubai brachte jeden Titel on-chain, mit handelbaren Urkunden, optimiert für Marktliquidität, also das Gegenteil dessen, was eine Siedlung braucht.",
   cornerCaption:
     "Kommodifizierung als dritte Achse. Lesbarkeit und Kommodifizierung treten meist gemeinsam auf und sind doch nicht dasselbe. Das Ziel ist dezentral, gering lesbar und dekommodifiziert, und dennoch rechtlich anerkannt.",
   whatLabel: "Wie es funktioniert",
@@ -196,14 +196,14 @@ const de: CadastralMessages = {
     },
     {
       title: "Halten",
-      body: "Ansprüche liegen in kryptografischen Datenspeichern, die jeder Haushalt selbst kontrolliert, in der Praxis ein Telefon. Kryptografisches Hashing liefert eine Spur, die keine Institution still umschreiben kann.",
+      body: "Ansprüche liegen in kryptografischen Datenspeichern, die jeder Haushalt selbst kontrolliert, in der Praxis also auf einem Telefon. Kryptografisches Hashing liefert eine Prüfspur, die keine Institution unbemerkt umschreiben kann.",
     },
     {
       title: "Bündeln",
       body: "Beschließt eine Gemeinschaft, Anerkennung zu suchen, bündeln die Mitglieder ihre eigenen Aufzeichnungen zu einer kollektiven, überprüfbaren Eingabe, die einem Beweismaßstab genügen kann.",
     },
   ],
-  attestationCaption: "Eine einzelne Grenzvereinbarung, die Einheit, aus der das ganze Register aufgebaut ist.",
+  attestationCaption: "Eine einzelne Grenzvereinbarung, der Baustein, aus dem das ganze Register aufgebaut ist.",
   frameworkLabel: "Der Rahmen",
   frameworkLead:
     "Der Beitrag ist eine Taxonomie: welche Regeln eines Landregisters in der Infrastruktur festgeschrieben gehören, welche die Gemeinschaft einstellen können soll und welche beim menschlichen Urteil bleiben müssen.",
@@ -239,7 +239,7 @@ const de: CadastralMessages = {
   limitsLabel: "Ehrliche Grenzen",
   limits: [
     "Das Design des Protokolls wird eine Reihe von Problemen lösen müssen, die keine dieser Technologien von sich aus beseitigt: das Orakelproblem, denn nichts, was in ein Ledger geschrieben wird, weiß, was vor Ort wahr ist; die Durchsetzung, die weiterhin von einem handlungsbereiten Staat abhängt; die Rechtsfeststellung, die langsam und menschlich ist und es bleiben sollte; gefälschte Ansprüche und der Ausschluss der eigenen Leute durch eine Gemeinschaft; und die schlichte Frage, wer ein Register über Jahrzehnte pflegt.",
-    "Was Programmierbarkeit dem entgegensetzt, ist eng begrenzt und doch real. Ostrom hat gezeigt, dass Gemeinschaften gemeinsames Land über Generationen ohne zentralen Titel verwalten, und die Arbeit besteht darin, einige dieser Zusagen als glaubwürdige Bindungen zu kodieren, in einer Form, die die Menschen überdauert, die sie gegeben haben. Ein von einer Verwaltung gebautes Register flacht ab, was es erfasst, während lebendige und gemeinschaftliche Systeme ihre Komplexität halten, und diese Forschung steht in dieser Spannung, statt sie aufzulösen.",
+    "Was Programmierbarkeit dem entgegensetzt, ist eng begrenzt und doch real. Ostrom hat gezeigt, dass Gemeinschaften gemeinsames Land über Generationen ohne zentralen Titel verwalten, und die Arbeit besteht darin, einige dieser Zusagen als glaubwürdige Bindungen zu kodieren, in einer Form, die die Menschen überdauert, die sie gegeben haben. Ein von einer Verwaltung gebautes Register verflacht, was es erfasst, während lebendige und gemeinschaftliche Systeme ihre Komplexität halten, und diese Forschung steht in dieser Spannung, statt sie aufzulösen.",
   ],
   askLabel: "An der Forschung mitwirken",
   ask: {
