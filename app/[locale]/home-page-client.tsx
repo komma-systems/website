@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useState, useRef } from "react"
+import Link from "next/link"
 import { useParams } from "next/navigation"
 import { Navigation } from "@/components/navigation"
 import { AnimatedElement } from "@/components/animated-element"
@@ -128,7 +129,7 @@ const INITIATIVES = [
     stage: "In development",
     tags: ["agreements", "land", "tech"],
     projects: [
-      { name: "Land mapping", href: null },
+      { name: "Cadastral institutions", href: "/cadastral-institutions", internal: true },
       { name: "Kair (relational bundles)", href: "https://kair.is/" },
       { name: "Silt (KommaOS)", href: null },
     ],
@@ -409,7 +410,16 @@ export function HomePageClient() {
                             Projects
                           </span>
                           {initiative.projects.map((project) =>
-                            project.href ? (
+                            project.href && "internal" in project && project.internal ? (
+                              <Link
+                                key={project.name}
+                                href={`/${locale}${project.href}`}
+                                onClick={(e) => e.stopPropagation()}
+                                className="text-field-wide font-mono text-sm border-b border-white/30 pb-0.5 transition-[filter] hover:brightness-125"
+                              >
+                                {project.name}
+                              </Link>
+                            ) : project.href ? (
                               <a
                                 key={project.name}
                                 href={project.href}
