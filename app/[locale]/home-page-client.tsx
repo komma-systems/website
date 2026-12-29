@@ -89,7 +89,7 @@ const INITIATIVES = [
     stage: "Demonstrating",
     tags: ["governance", "tech", "AI"],
     projects: [
-      { name: "Kair (platform)", href: "https://kair.is/" },
+      { name: "BRAID (app)", href: "https://braid.talk/" },
       { name: "Device", href: "https://meld.earth/" },
       { name: "10x100", href: "https://10x100.kair.is/" },
       { name: "InnoVer", href: null },
@@ -130,7 +130,7 @@ const INITIATIVES = [
     tags: ["agreements", "land", "tech"],
     projects: [
       { name: "Cadastral institutions", href: "/cadastral-institutions", internal: true },
-      { name: "Kair (relational bundles)", href: "https://kair.is/" },
+      { name: "BRAID (relational bundles)", href: "https://braid.talk/" },
       { name: "Silt (KommaOS)", href: null },
     ],
     href: null,
@@ -168,7 +168,7 @@ const INITIATIVES = [
     stage: "Research",
     tags: ["education", "commons"],
     projects: [
-      { name: "A Tale of Planetary Enclosure", href: "https://www.exclosu.re/" },
+      { name: "A Tale of Planetary Enclosure", href: "https://exclosu.re/" },
       { name: "Pattern wiki", href: null },
       { name: "EX:CLSR fund", href: null },
     ],
@@ -811,7 +811,7 @@ export function HomePageClient() {
                     </div>
                   </div>
                   <p className="text-sm text-gray-500 leading-relaxed">
-                    Robert Matijević is a fullstack developer and technical lead with a decade of experience shipping software and leading engineering teams across complex, multi-layer systems. He brings a generalist depth across frontend, backend, and infrastructure that lets him move fluidly between architecture decisions and hands-on implementation with expertise in Rust. Alongside his professional work, Robert pursues a personal fascination with the world's writing systems. He joined KOMMA as Meld Initiative Technical Lead in 2025, where he leads development of the Kair platform.
+                    Robert Matijević is a fullstack developer and technical lead with a decade of experience shipping software and leading engineering teams across complex, multi-layer systems. He brings a generalist depth across frontend, backend, and infrastructure that lets him move fluidly between architecture decisions and hands-on implementation with expertise in Rust. Alongside his professional work, Robert pursues a personal fascination with the world's writing systems. He joined KOMMA as Meld Initiative Technical Lead in 2025, where he leads development of the BRAID app.
                   </p>
                 </div>
               </AnimatedElement>
