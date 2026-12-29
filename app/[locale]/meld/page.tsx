@@ -116,9 +116,12 @@ export default async function MeldPage({ params }: PageProps) {
               </p>
               <span className={sideLabel}>{t.side.team}</span>
               <span className={sideValue}>
-                {t.side.teamValue[0]}
-                <br />
-                {t.side.teamValue[1]}
+                {t.side.teamValue.map((member, i) => (
+                  <span key={member}>
+                    {i > 0 ? <br /> : null}
+                    {member}
+                  </span>
+                ))}
               </span>
               <span className={sideLabel}>{t.side.partners}</span>
               <a
