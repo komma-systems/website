@@ -61,7 +61,7 @@ export default async function MeldPage({ params }: PageProps) {
   const locale: Locale = isLocale(raw) ? raw : defaultLocale
   const t = meldMessages[locale]
   const today = new Date().toISOString().slice(0, 10)
-  const cardHrefs = ["https://kair.is/", "https://meld.earth/"]
+  const cardHrefs = ["https://braid.talk/", "https://meld.earth/"]
   const cardImgs = ["/meld/kair.png", "/meld/device.png"]
 
   return (
@@ -105,8 +105,8 @@ export default async function MeldPage({ params }: PageProps) {
               </span>
               <span className={sideLabel}>{t.side.projects}</span>
               <p className="leading-7">
-                <a href="https://kair.is/" target="_blank" rel="noopener noreferrer" className={sideLink}>
-                  Kair
+                <a href="https://braid.talk/" target="_blank" rel="noopener noreferrer" className={sideLink}>
+                  BRAID
                 </a>
                 <br />
                 <a href="https://meld.earth/" target="_blank" rel="noopener noreferrer" className={sideLink}>

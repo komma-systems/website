@@ -63,7 +63,7 @@ const en: MeldMessages = {
   what: [
     { title: "Capture", body: "The device sits in the room. Participants consent with a physical NFC tap, and transcription and anonymisation happen privately on the device itself, running KairOS." },
     { title: "Structure", body: "After each session, a knowledge graph maps the themes, the relationships between contributions, and how positions shift from one session to the next." },
-    { title: "Return", body: "Through the Kair platform, facilitators and participants receive the conversation back, legible, comparable, and ready to act on." },
+    { title: "Return", body: "Through the BRAID app, facilitators and participants receive the conversation back, legible, comparable, and ready to act on." },
   ],
   principlesLabel: "Design Principles",
   principles: [
@@ -86,12 +86,12 @@ const en: MeldMessages = {
     pill: "Announcement coming soon",
     title: "First production deployment",
     body: "Meld is entering its first production deployment through a publicly funded programme in rural Germany. Full details of the implementation, the places involved, and our partners will be announced here shortly.",
-    imageAlt: "The Meld device and the Kair app",
+    imageAlt: "The Meld device and the BRAID app",
   },
   cards: [
     {
       tag: "Platform",
-      title: "Kair",
+      title: "BRAID",
       desc: "Structures deliberation into a queryable knowledge graph, with an open API to build on.",
     },
     {
@@ -172,7 +172,7 @@ const de: MeldMessages = {
   what: [
     { title: "Erfassen", body: "Das Gerät steht im Raum. Teilnehmende willigen per NFC-Tippen ein; Transkription und Anonymisierung geschehen privat direkt auf dem Gerät, das auf KairOS läuft." },
     { title: "Strukturieren", body: "Nach jeder Sitzung bildet ein Wissensgraph die Themen ab, die Beziehungen zwischen Beiträgen, und wie sich Positionen von Sitzung zu Sitzung verschieben." },
-    { title: "Zurückgeben", body: "Über die Kair-Plattform erhalten Moderierende und Teilnehmende das Gespräch zurück, lesbar, vergleichbar und handlungsfähig." },
+    { title: "Zurückgeben", body: "Über die BRAID-App erhalten Moderierende und Teilnehmende das Gespräch zurück, lesbar, vergleichbar und handlungsfähig." },
   ],
   principlesLabel: "Gestaltungsprinzipien",
   principles: [
@@ -195,12 +195,12 @@ const de: MeldMessages = {
     pill: "Ankündigung folgt in Kürze",
     title: "Erster Produktiveinsatz",
     body: "Meld geht über ein öffentlich gefördertes Programm im ländlichen Deutschland in seinen ersten Produktiveinsatz. Alle Einzelheiten zur Umsetzung, zu den beteiligten Orten und zu unseren Partnern werden hier in Kürze bekannt gegeben.",
-    imageAlt: "Das Meld-Gerät und die Kair-App",
+    imageAlt: "Das Meld-Gerät und die BRAID-App",
   },
   cards: [
     {
       tag: "Plattform",
-      title: "Kair",
+      title: "BRAID",
       desc: "Strukturiert Deliberation in einen abfragbaren Wissensgraphen, mit offener API zum Weiterbauen.",
     },
     {
